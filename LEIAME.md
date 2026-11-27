@@ -28,7 +28,7 @@ hotel-site/
 7. **Localização:** texto, distâncias, endereço e mapa.
 8. **Chamada final e rodapé:** contato e redes sociais.
 
-A barra **Reserve sua estada** fica fixa no rodapé da tela e abre o painel de reserva, que sobe de baixo.
+A barra **Reserve sua acomodação** fica fixa no rodapé da tela e abre o painel de reserva, que sobe de baixo.
 
 ## Reserva
 
