@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hotel Campestre de Aldeia · Aldeia, Camaragibe – PE</title>
+<meta name="description" content="Hotel em Aldeia, Camaragibe – PE, em uma ampla área cercada pela Mata Atlântica, a 150 metros de altitude. Apartamentos e chalés, lazer, café da manhã regional e salões de reunião.">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:title" content="Hotel Campestre de Aldeia">
+<meta property="og:description" content="Em uma ampla área cercada pela Mata Atlântica, a 150 metros de altitude, em Aldeia – PE.">
+<meta property="og:image" content="assets/img/hotel-piscina.jpg">
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ================= CABEÇALHO ================= -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="hdr-logo" href="#inicio" aria-label="Hotel Campestre de Aldeia, início"><img src="assets/img/logo.svg" alt="Hotel Campestre de Aldeia" width="150" height="53"></a>
+    <nav class="hdr-nav" aria-label="Principal">
+      <a href="#hotel">O Hotel</a>
+      <a href="#acomodacoes">Acomodações</a>
+      <a href="#lazer">Lazer</a>
+      <a href="#gastronomia">Gastronomia</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+    <div class="hdr-act">
+      <a class="hdr-wa wa" target="_blank" rel="noopener" aria-label="WhatsApp do hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span data-t="hotel.phone"></span></a>
+      <button class="btn btn-primary btn-sm" data-book>Reservar</button>
+      <button class="hdr-burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- menu do celular -->
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#hotel">O Hotel</a><a href="#acomodacoes">Acomodações</a><a href="#lazer">Lazer</a><a href="#gastronomia">Gastronomia</a><a href="#eventos">Eventos</a><a href="#localizacao">Localização</a>
+  </nav>
+  <div class="mnav-foot">
+    <a class="wa" target="_blank" rel="noopener">WhatsApp <span data-t="hotel.phone"></span></a>
+    <a class="mail" data-t="hotel.email"></a>
+    <p data-t="hotel.address"></p>
+  </div>
+</div>
+
+<main id="conteudo">
+
+<!-- ================= CAPA ================= -->
+<section class="hero" id="inicio" aria-label="Apresentação">
+  <div class="hero-media">
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-copy">
+    <p class="kicker kicker-light" data-t="hotel.place"></p>
+    <h1 class="hero-title" data-t="hero.title"></h1>
+    <p class="hero-text" data-t="hero.text"></p>
+  </div>
+</section>
+
+<!-- ================= O HOTEL ================= -->
+<section class="s" id="hotel">
+  <div class="wrap split">
+    <div class="split-copy">
+      <p class="kicker" data-t="intro.label"></p>
+      <h2 class="h2" data-t="intro.title"></h2>
+      <div class="prose" id="introText"></div>
+    </div>
+    <figure class="split-media frame"><img id="introImg" alt="Hotel Campestre de Aldeia" loading="lazy"></figure>
+  </div>
+  <div class="wrap"><dl class="facts" id="facts"></dl></div>
+</section>
+
+<!-- ================= ACOMODAÇÕES ================= -->
+<section class="s s-tint" id="acomodacoes">
+  <div class="wrap">
+    <header class="s-head">
+      <div><p class="kicker" data-t="rooms.label"></p><h2 class="h2" data-t="rooms.title"></h2></div>
+      <p class="s-text" data-t="rooms.text"></p>
+    </header>
+    <ul class="amen" id="amen"></ul>
+    <div class="rooms" id="rooms"></div>
+    <div class="policies">
+      <h3 class="h3">Informações das diárias</h3>
+      <dl class="pol" id="policies"></dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LAZER ================= -->
+<section class="s" id="lazer">
+  <div class="wrap">
+    <header class="s-head">
+      <div><p class="kicker" data-t="leisure.label"></p><h2 class="h2" data-t="leisure.title"></h2></div>
+      <p class="s-text" data-t="leisure.text"></p>
+    </header>
+    <ul class="icons" id="icons"></ul>
+    <div class="gallery" id="leisureGallery"></div>
+  </div>
+</section>
+
+<!-- ================= GASTRONOMIA ================= -->
+<section class="s s-tint" id="gastronomia">
+  <div class="wrap split split-rev">
+    <div class="dine-media">
+      <figure class="frame dm-1" data-gal="dining" data-i="0"><img id="dine0" alt="" loading="lazy"></figure>
+      <figure class="frame dm-2" data-gal="dining" data-i="1"><img id="dine1" alt="" loading="lazy"></figure>
+    </div>
+    <div class="split-copy">
+      <p class="kicker" data-t="dining.label"></p>
+      <h2 class="h2" data-t="dining.title"></h2>
+      <p class="lead" data-t="dining.text"></p>
+      <dl class="mini" id="dineExtra"></dl>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EVENTOS ================= -->
+<section class="s s-dark" id="eventos">
+  <div class="wrap">
+    <header class="s-head">
+      <div><p class="kicker kicker-light" data-t="events.label"></p><h2 class="h2" data-t="events.title"></h2></div>
+      <p class="s-text" data-t="events.text"></p>
+    </header>
+    <div class="ev">
+      <div class="ev-table">
+        <table>
+          <thead><tr><th scope="col">Salão</th><th scope="col">Dimensões</th><th scope="col">Área</th></tr></thead>
+          <tbody id="halls"></tbody>
+        </table>
+        <ul class="ev-feat"><li>Climatizados</li><li>Auditório ou mesas</li><li>Terraço para coffee break</li></ul>
+        <p class="ev-wed" id="evWed"></p>
+        <a class="btn btn-light" id="evBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Solicitar orçamento</a>
+      </div>
+      <div class="ev-gal" id="evGallery"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOCALIZAÇÃO ================= -->
+<section class="s" id="localizacao">
+  <div class="wrap split">
+    <div class="split-copy">
+      <p class="kicker" data-t="location.label"></p>
+      <h2 class="h2" data-t="location.title"></h2>
+      <div class="prose" id="locText"></div>
+      <dl class="dist" id="dist"></dl>
+      <address class="addr" data-t="hotel.address"></address>
+      <div class="btns"><a class="btn btn-primary" id="routeBtn" target="_blank" rel="noopener">Como chegar</a><a class="btn btn-ghost wa" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+    </div>
+    <div class="map frame"><iframe id="map" title="Mapa: Hotel Campestre de Aldeia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</section>
+
+<!-- ================= CHAMADA FINAL ================= -->
+<section class="cta" aria-label="Reservas">
+  <div class="cta-bg" id="ctaBg"></div>
+  <div class="wrap cta-in">
+    <p class="kicker kicker-light">Reservas</p>
+    <h2 class="h2">Planeje sua estada</h2>
+    <p>Envie sua solicitação e nossa equipe responde pelo WhatsApp.</p>
+    <button class="btn btn-light" data-book>Solicitar reserva</button>
+  </div>
+</section>
+</main>
+
+<!-- ================= RODAPÉ ================= -->
+<footer class="ftr">
+  <div class="wrap ftr-grid">
+    <div class="ftr-brand"><img src="assets/img/logo-branco.svg" alt="Hotel Campestre de Aldeia" width="160" height="56" loading="lazy"><p data-t="hotel.place"></p></div>
+    <div><h3>Contato</h3><ul><li><a class="wa" target="_blank" rel="noopener">WhatsApp <span data-t="hotel.phone"></span></a></li><li><a class="mail" data-t="hotel.email"></a></li><li data-t="hotel.address"></li></ul></div>
+    <div><h3>Hotel</h3><ul><li><a href="#acomodacoes">Acomodações</a></li><li><a href="#lazer">Lazer</a></li><li><a href="#gastronomia">Gastronomia</a></li><li><a href="#eventos">Eventos</a></li><li><a href="#localizacao">Localização</a></li></ul></div>
+    <div><h3>Redes sociais</h3><div class="social" id="social"></div></div>
+  </div>
+  <div class="wrap ftr-base"><span>© <span id="yr"></span> <span data-t="hotel.name"></span></span><a href="#inicio">Voltar ao topo</a></div>
+</footer>
+
+<!-- ================= RESERVA: barra fixa + painel que sobe ================= -->
+<div class="bk" id="bk" aria-hidden="true">
+  <div class="bk-bg" data-close></div>
+  <section class="bk-panel" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+    <button type="button" class="bk-close" data-close>Fechar <i aria-hidden="true"></i></button>
+    <form class="bk-form" id="bkForm" novalidate>
+      <header class="bk-head">
+        <h2 id="bkTitle">Reserve sua estada</h2>
+        <p>Preencha os dados e envie pelo WhatsApp. Nossa equipe confirma a disponibilidade com você.</p>
+      </header>
+      <div class="bk-cols">
+        <div>
+          <fieldset>
+            <legend>Datas e horários</legend>
+            <div class="g2">
+              <label class="f"><span>Check-in</span><input type="date" id="fIn"></label>
+              <label class="f"><span>Chegada prevista</span><select id="fInT"></select></label>
+              <label class="f"><span>Check-out</span><input type="date" id="fOut"></label>
+              <label class="f"><span>Saída prevista</span><select id="fOutT"></select></label>
+            </div>
+            <p class="hint" id="tHint"></p>
+          </fieldset>
+          <fieldset>
+            <legend>Tipo de diária</legend>
+            <div class="seg">
+              <label><input type="radio" name="plan" value="cafe" checked><span><b>Com café da manhã</b><small>Diária padrão</small></span></label>
+              <label><input type="radio" name="plan" value="completa"><span><b>Diária completa</b><small>Três refeições</small></span></label>
+            </div>
+          </fieldset>
+        </div>
+        <div>
+          <fieldset>
+            <legend>Quartos e hóspedes</legend>
+            <div id="lines" class="lines"></div>
+            <button type="button" class="add" id="addLine"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Adicionar quarto</button>
+          </fieldset>
+          <fieldset>
+            <legend>Seus dados</legend>
+            <label class="f"><span>Nome completo</span><input id="fName" autocomplete="name"></label>
+            <label class="f"><span>Observações <em>(opcional)</em></span><textarea id="fNote" rows="2"></textarea></label>
+          </fieldset>
+        </div>
+      </div>
+      <div class="bk-foot">
+        <p class="sum" id="sum" aria-live="polite"></p>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn btn-primary btn-block" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button>
+      </div>
+    </form>
+  </section>
+  <button type="button" class="bk-bar" id="bkBar" aria-controls="bk" aria-expanded="false">Reserve sua estada <i aria-hidden="true"></i></button>
+</div>
+
+<!-- ================= DETALHES DA ACOMODAÇÃO ================= -->
+<div class="dlg" id="room" aria-hidden="true">
+  <div class="dlg-bg" data-close></div>
+  <div class="dlg-box rm" role="dialog" aria-modal="true" aria-labelledby="rmTitle">
+    <button type="button" class="x x-float" data-close aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="rm-media" id="rmMedia"></div>
+    <div class="rm-body">
+      <p class="kicker">Acomodação</p>
+      <h2 class="h2" id="rmTitle"></h2>
+      <p id="rmText"></p>
+      <ul class="amen amen-list" id="rmAmen"></ul>
+      <button class="btn btn-primary" id="rmBook">Reservar esta acomodação</button>
+    </div>
+  </div>
+</div>
+
+<!-- galeria -->
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Galeria">
+  <button class="lb-x" id="lbX" aria-label="Fechar"><svg viewBox="0 0 24 24"><use href="#i-x"/></svg></button>
+  <button class="lb-n lb-p" id="lbP" aria-label="Anterior"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-n lb-nx" id="lbN" aria-label="Próxima"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
+</div>
+
+<!-- ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a8 8 0 0 1-3.9-3.4c-.2-.3 0-.5.1-.6l.7-1c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+</svg>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
